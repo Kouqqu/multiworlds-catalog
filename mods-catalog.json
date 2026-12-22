@@ -433,6 +433,22 @@
       "accentHex": "#34D399"
     },
     {
+      "id": "ok-zoomer-nf",
+      "name": "OK Zoomer",
+      "version": "10.0.0-beta.15",
+      "category": "Звук и камера",
+      "description": "Плавный настраиваемый зум камеры с кинематографичным приближением и зум-эффектами.",
+      "fileName": "ok_zoomer-neo-10.0.0-beta.15.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/aXf2OSFU/versions/byiGSVuQ/ok_zoomer-neo-10.0.0-beta.15.jar",
+      "sizeBytes": 216719,
+      "sha512": "8a38c306eb3cfa6531fa403a09921b3a50f0175f54946567c2e227cc526aae156a624ff947bede189bf5de33b828183579bc22d50f4a78206cf69940b3ef6be1",
+      "isBuiltIn": false,
+      "isShader": false,
+      "iconUrl": "https://raw.githubusercontent.com/Kouqqu/multiworlds-catalog/main/icons/ok-zoomer.png",
+      "iconPathData": "M 11,4 A 7,7 0 1 0 11,18 A 7,7 0 1 0 11,4 M 16.2,16.2 L 20.5,20.5 M 8.5,11 H 13.5 M 11,8.5 V 13.5",
+      "accentHex": "#38BDF8"
+    },
+    {
       "id": "architectury-api-nf",
       "name": "Architectury API",
       "version": "13.0.12",
