@@ -1,0 +1,81 @@
+name: Изменить мод / шейдер
+
+on:
+  workflow_dispatch:
+    inputs:
+      mod_query:
+        description: "Название или ID мода (например Smooth Swapping или smooth-swapping-nf)"
+        required: true
+        type: string
+      profile:
+        description: "В каком профиле изменить"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - hiland
+          - uprise
+      category:
+        description: "Новая категория"
+        required: true
+        default: "(не менять)"
+        type: choice
+        options:
+          - "(не менять)"
+          - Графика
+          - Утилиты
+          - Оптимизация
+          - Звук и камера
+      name:
+        description: "Новое название (оставь пустым, чтобы не менять)"
+        required: false
+        default: ""
+        type: string
+      description:
+        description: "Новое описание (оставь пустым, чтобы не менять)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  edit-mod:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Edit mod in catalog
+        env:
+          MOD_QUERY: ${{ inputs.mod_query }}
+          PROFILE: ${{ inputs.profile }}
+          CATEGORY: ${{ inputs.category }}
+          NAME: ${{ inputs.name }}
+          DESCRIPTION: ${{ inputs.description }}
+        run: |
+          python scripts/manage_catalog.py edit \
+            --query "$MOD_QUERY" \
+            --profile "$PROFILE" \
+            --category "$CATEGORY" \
+            --name "$NAME" \
+            --description "$DESCRIPTION"
+
+      - name: Commit and push catalog update
+        run: |
+          git config user.name "MultiWorlds Bot"
+          git config user.email "bot@multiworlds.local"
+          git add mods-catalog.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: edit mod (${{ inputs.mod_query }})"
+          git push

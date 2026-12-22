@@ -360,7 +360,7 @@
       "id": "smooth-swapping-nf",
       "name": "Smooth Swapping",
       "version": "0.9.3.2",
-      "category": "Утилиты",
+      "category": "Графика",
       "description": "Плавная анимация перемещения и перекладывания предметов в инвентаре.",
       "fileName": "smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
       "downloadUrl": "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
@@ -369,7 +369,7 @@
       "isBuiltIn": false,
       "isShader": false,
       "iconPathData": "M 4,9 H 18 M 14,5 L 18,9 L 14,13 M 20,15 H 6 M 10,11 L 6,15 L 10,19",
-      "accentHex": "#34D399"
+      "accentHex": "#F472D0"
     },
     {
       "id": "easegui-nf",

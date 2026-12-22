@@ -265,6 +265,43 @@ def cmd_remove(args):
     print("Removed:", ", ".join(removed))
 
 
+def cmd_edit(args):
+    query = args.query.strip().lower()
+    if not query:
+        print("ERROR: Empty query", file=sys.stderr)
+        sys.exit(1)
+
+    with open(CATALOG_PATH, encoding="utf-8") as fp:
+        catalog = json.load(fp)
+
+    profiles = ["uprise", "hiland"] if args.profile == "both" else [args.profile]
+    edited = []
+
+    for profile in profiles:
+        for e in catalog.get(profile, []):
+            eid = e.get("id", "").lower()
+            ename = e.get("name", "").lower()
+            if eid == query or ename == query or eid.startswith(query + "-"):
+                if args.category and args.category != "(не менять)":
+                    e["category"] = args.category
+                    accent, _ = CATEGORY_STYLE.get(args.category, (e.get("accentHex", "#A855F7"), ""))
+                    e["accentHex"] = accent
+                if args.name and args.name.strip():
+                    e["name"] = args.name.strip()
+                if args.description and args.description.strip():
+                    e["description"] = args.description.strip()
+                edited.append(f"{profile}:{e.get('id')}")
+
+    if not edited:
+        print(f"ERROR: Mod matching '{args.query}' not found in {profiles}", file=sys.stderr)
+        sys.exit(1)
+
+    with open(CATALOG_PATH, "w", encoding="utf-8") as fp:
+        json.dump(catalog, fp, ensure_ascii=False, indent=2)
+        fp.write("\n")
+    print("Edited:", ", ".join(edited))
+
+
 def main():
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -279,9 +316,18 @@ def main():
     p_rm.add_argument("--query", required=True)
     p_rm.add_argument("--profile", choices=["both", "hiland", "uprise"], default="both")
 
+    p_edit = sub.add_parser("edit")
+    p_edit.add_argument("--query", required=True)
+    p_edit.add_argument("--profile", choices=["both", "hiland", "uprise"], default="both")
+    p_edit.add_argument("--category", default="(не менять)")
+    p_edit.add_argument("--name", default="")
+    p_edit.add_argument("--description", default="")
+
     args = parser.parse_args()
     if args.cmd == "add":
         cmd_add(args)
+    elif args.cmd == "edit":
+        cmd_edit(args)
     else:
         cmd_remove(args)
 
