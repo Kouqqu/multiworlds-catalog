@@ -1,0 +1,76 @@
+name: Добавить мод / шейдер
+
+on:
+  workflow_dispatch:
+    inputs:
+      modrinth_url:
+        description: "Ссылка на Modrinth (например https://modrinth.com/mod/jade)"
+        required: true
+        type: string
+      profile:
+        description: "Профиль сервера"
+        required: true
+        default: "hiland"
+        type: choice
+        options:
+          - hiland
+          - uprise
+          - both
+      category:
+        description: "Категория в лаунчере"
+        required: true
+        default: "Утилиты"
+        type: choice
+        options:
+          - Утилиты
+          - Графика
+          - Оптимизация
+          - Звук и камера
+      description:
+        description: "Описание на русском (необязательно — иначе возьмётся с Modrinth)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  add-mod:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Fetch from Modrinth and update catalog
+        env:
+          MODRINTH_URL: ${{ inputs.modrinth_url }}
+          PROFILE: ${{ inputs.profile }}
+          CATEGORY: ${{ inputs.category }}
+          DESCRIPTION: ${{ inputs.description }}
+        run: |
+          python scripts/manage_catalog.py add \
+            --url "$MODRINTH_URL" \
+            --profile "$PROFILE" \
+            --category "$CATEGORY" \
+            --description "$DESCRIPTION"
+
+      - name: Commit and push catalog update
+        run: |
+          git config user.name "MultiWorlds Bot"
+          git config user.email "bot@multiworlds.local"
+          git add mods-catalog.json icons/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "feat: add/update mod from Modrinth (${{ inputs.profile }})"
+          git push
