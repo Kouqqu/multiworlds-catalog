@@ -417,6 +417,22 @@
       "accentHex": "#FBBF24"
     },
     {
+      "id": "jade-nf",
+      "name": "Jade",
+      "version": "15.11.0",
+      "category": "Графика",
+      "description": "Показывает информацию о блоках, механизмах и мобах, на которые вы смотрите.",
+      "fileName": "Jade-1.21.1-NeoForge-15.11.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar",
+      "sizeBytes": 738061,
+      "sha512": "c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4",
+      "isBuiltIn": false,
+      "isShader": false,
+      "iconUrl": "https://raw.githubusercontent.com/Kouqqu/multiworlds-catalog/main/icons/jade.png",
+      "iconPathData": "M 12,3 A 9,9 0 1 0 12,21 A 9,9 0 1 0 12,3 M 12,8 V 12 M 12,15.5 V 16",
+      "accentHex": "#34D399"
+    },
+    {
       "id": "architectury-api-nf",
       "name": "Architectury API",
       "version": "13.0.12",
