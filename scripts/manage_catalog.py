@@ -8,6 +8,7 @@ import os
 import re
 import sys
 import urllib.request
+import zipfile
 from pathlib import Path
 from PIL import Image
 
@@ -108,6 +109,38 @@ def save_icon_png(slug: str, icon_url: str | None) -> str | None:
         return None
 
 
+def extract_fabric_mod_ids_from_url(download_url: str) -> list[str]:
+    """Download a Fabric JAR in memory and extract all fabric.mod.json IDs (including nested JiJ)."""
+    def read_ids(zf: zipfile.ZipFile) -> set[str]:
+        found = set()
+        if "fabric.mod.json" in zf.namelist():
+            try:
+                meta = json.loads(zf.read("fabric.mod.json").decode("utf-8", errors="ignore"))
+                if isinstance(meta.get("id"), str) and meta["id"].strip():
+                    found.add(meta["id"].strip().lower())
+                for prov in meta.get("provides", []) or []:
+                    if isinstance(prov, str) and prov.strip():
+                        found.add(prov.strip().lower())
+            except Exception:
+                pass
+        for name in zf.namelist():
+            if name.startswith("META-INF/jars/") and name.endswith(".jar"):
+                try:
+                    with zipfile.ZipFile(io.BytesIO(zf.read(name))) as inner:
+                        found.update(read_ids(inner))
+                except Exception:
+                    pass
+        return found
+
+    try:
+        raw = download_bytes(download_url)
+        with zipfile.ZipFile(io.BytesIO(raw)) as zf:
+            return sorted(read_ids(zf))
+    except Exception as exc:
+        print(f"Warning: could not extract Fabric modIds from {download_url}: {exc}", file=sys.stderr)
+        return []
+
+
 def upsert_entry(entries: list, entry: dict):
     for i, existing in enumerate(entries):
         if existing.get("id", "").lower() == entry["id"].lower():
@@ -151,6 +184,10 @@ def ensure_hidden_dep(dep_project_id: str, profile: str, entries: list) -> str |
         "iconPathData": "M 12,3 L 20,7.5 L 12,12 L 4,7.5 Z",
         "accentHex": "#A855F7",
     }
+    if profile == "uprise":
+        mod_ids = extract_fabric_mod_ids_from_url(f["url"])
+        if mod_ids:
+            dep_entry["modIds"] = mod_ids
     upsert_entry(entries, dep_entry)
     print(f"  + Added hidden dependency: {entry_id} ({ver['version_number']})")
     return entry_id
@@ -210,6 +247,10 @@ def cmd_add(args):
         }
         if icon_url:
             entry["iconUrl"] = icon_url
+        if profile == "uprise" and not is_shader:
+            mod_ids = extract_fabric_mod_ids_from_url(f["url"])
+            if mod_ids:
+                entry["modIds"] = mod_ids
         if len(req_ids) == 1:
             entry["requiresModId"] = req_ids[0]
         elif len(req_ids) > 1:
