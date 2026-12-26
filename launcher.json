@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "1.3.6",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-launcher/releases/download/v1.3.6/MultiWorldsLauncher.exe",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.6/MultiWorldsLauncher.exe",
   "sha256": "bc21411076c70564e832cc1bdd4d6b39ba94466deaf2a04f49f1419f64410967",
   "size": 148839541,
   "notes": "Обновление v1.3.6: единый сервер MultiWorlds FRESH (26.3 Fabric), 47 вшитых базовых модов и 3 ресурспака, 101 реальная карточка модов с иконками, строгая защита от сторонних модов."
