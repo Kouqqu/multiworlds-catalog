@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.9",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.9/MultiWorldsLauncher.exe",
-  "sha256": "2bda6f85adc9938c70dabc7f95eb72ce4b369c804c127720546d80e29bf59bc8",
-  "size": 148836469,
-  "notes": "Обновление v1.3.9: граница Швов MWF на карте Diorama вместо ванильной, переключатель канала обновлений (Релиз / Бета по паролю) в Настройках, обновлённые хэши модов."
+  "version": "1.3.10",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.10/MultiWorldsLauncher.exe",
+  "sha256": "9389a3873fc4986853cf79fd2c00919837987bb6e99a7a092d27929fb0e1c70d",
+  "size": 148864631,
+  "notes": "Обновление v1.3.10: фикс русских ассетов, GUI /clan, документация /mwf help, оверлей подзорной трубы, подробная БД ПАА + FireStreak, подсказки XP/состояния, обновление модов MWF."
 }
