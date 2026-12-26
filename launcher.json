@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.8",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.8/MultiWorldsLauncher.exe",
-  "sha256": "9fbde6d7a9d2e9dd947d5e5d8dae9e0b2ce1f0e800b5c057f2cac161cf82d7d0",
-  "size": 148833397,
-  "notes": "Обновление v1.3.8: OP-координаты в F3 и на карте diorama-mwf, чистая главная карточка MW FRESH (26.3, онлайн без /50, Соц. РП), сохранение шейдеров Euphoria Patches, очищенный каталог (95 карточек), предупреждение EaseGUI ↔ Smooth GUI, убраны лишние пометки на карточках."
+  "version": "1.3.9",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.9/MultiWorldsLauncher.exe",
+  "sha256": "2bda6f85adc9938c70dabc7f95eb72ce4b369c804c127720546d80e29bf59bc8",
+  "size": 148836469,
+  "notes": "Обновление v1.3.9: граница Швов MWF на карте Diorama вместо ванильной, переключатель канала обновлений (Релиз / Бета по паролю) в Настройках, обновлённые хэши модов."
 }
