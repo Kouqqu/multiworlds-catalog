@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.12",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.12/MultiWorldsLauncher.exe",
-  "sha256": "e2f593d984ebed8d5898c9938b890f9d390a207572c4acabbd03bd645e8b6650",
-  "size": 148875383,
-  "notes": "Обновление v1.3.12: исправлены клики кнопок в /clan, /wordle и /mwf help под MC 26.3, фокус полей ввода в /clan."
+  "version": "1.3.13",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.13/MultiWorldsLauncher.exe",
+  "sha256": "c3371db5246fa280e4d85889ab5e58c3b97f2789528963c7a646a4327ebac98a",
+  "size": 148877431,
+  "notes": "Обновление v1.3.13: подсветка кнопок при наведении и звук клика в /clan, /wordle и /mwf help, описание пирамиды радио/дисков."
 }
