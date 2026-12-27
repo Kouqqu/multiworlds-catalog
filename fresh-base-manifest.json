@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T01:40:18Z",
+  "mods": [
+    {
+      "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
+      "sha256": "cf58ace1e24997ce9af40152f7caed342e38dc7a0277312f9d04b770bc047f1c",
+      "size": 132605,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animatica-0.7.1%2Bbeta.1%2B26.3-fabric.jar"
+    },
+    {
+      "fileName": "appleskin-fabric-mc26.3-3.0.10.jar",
+      "sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
+      "size": 180194,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/appleskin-fabric-mc26.3-3.0.10.jar"
+    },
+    {
+      "fileName": "architectury-fabric-22.1.9.jar",
+      "sha256": "fc30b343557d4ea139a9a32e37c02d0fe57702cdae15f781dd5e5ff4a44ccfbe",
+      "size": 653704,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/architectury-fabric-22.1.9.jar"
+    },
+    {
+      "fileName": "bbe-fabric-1.5.1+mc26.3.jar",
+      "sha256": "07a7d2809d46f8eaecf8ebe4b631470c0d926a0e691a6f2ecdefa078f2e611b4",
+      "size": 213484,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/bbe-fabric-1.5.1%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "cloth-config-fabric-26.3.172.jar",
+      "sha256": "2e992b7e2311c4c652b64798924f24e021b4207314bc80e3e7a6ee99a0143529",
+      "size": 1135848,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/cloth-config-fabric-26.3.172.jar"
+    },
+    {
+      "fileName": "continuity-3.0.1+26.3.jar",
+      "sha256": "429fb0946118e86cce8ace8b57d07e1971088fb3f8115439bb0f2f12df14f511",
+      "size": 1002033,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/continuity-3.0.1%2B26.3.jar"
+    },
+    {
+      "fileName": "CrashAssistant-fabric-26.2-26.3-1.11.14.jar",
+      "sha256": "dd76ebfebbcc3d9457c7b7a37509ef5aeb0d69edc323060a8fc7c31b8d6f97dd",
+      "size": 3464190,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/CrashAssistant-fabric-26.2-26.3-1.11.14.jar"
+    },
+    {
+      "fileName": "debugify-26.3.0.0.jar",
+      "sha256": "88c86804997207a6438782fe4d42467cc797bec7de6e6a051cf8e2026a828f63",
+      "size": 355344,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/debugify-26.3.0.0.jar"
+    },
+    {
+      "fileName": "diorama-0.16.0-mwf+26.3.jar",
+      "sha256": "d970ce2c8a6ddd63fd7d8fef919ab6628d737f9ff68ce7e8f864867281953179",
+      "size": 2172825,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/diorama-0.16.0-mwf%2B26.3.jar"
+    },
+    {
+      "fileName": "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar",
+      "sha256": "fc1926f38bae5ef3342993670bec440344634023273635dd964ab292c1481a2a",
+      "size": 189665,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar"
+    },
+    {
+      "fileName": "emf_compat_core_fabric_26.3_2.4.0.jar",
+      "sha256": "badb7bc69a01bd03f19e551d22c75b59e690ed7b128df8265b01691a61a91130",
+      "size": 182801,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/emf_compat_core_fabric_26.3_2.4.0.jar"
+    },
+    {
+      "fileName": "emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+      "sha256": "32903265d8f91d5c21cf1b53a2a4c6472fbc869f142f70a579f386019e055773",
+      "size": 2351127,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar"
+    },
+    {
+      "fileName": "entity_model_features-3.3.17-26.3-fabric.jar",
+      "sha256": "d4e78270aedaf20fe8756f43533f6c768f08de4b41b9be8d5855a75a3c191bbd",
+      "size": 689581,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/entity_model_features-3.3.17-26.3-fabric.jar"
+    },
+    {
+      "fileName": "entity_texture_features-7.2.11-26.3-fabric.jar",
+      "sha256": "ed840e36d6135f2d62dfbe19c3c68bd02287aef6805d19ed370bfd7636e54233",
+      "size": 830537,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/entity_texture_features-7.2.11-26.3-fabric.jar"
+    },
+    {
+      "fileName": "entityculling-fabric-1.12.3-mc26.3.jar",
+      "sha256": "dc282418f8204027b2b5e9ff803b392e45e8739c864c2928260708c731c5808f",
+      "size": 1525400,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/entityculling-fabric-1.12.3-mc26.3.jar"
+    },
+    {
+      "fileName": "fabric-api-0.170.0+26.3.jar",
+      "sha256": "b09d2387498d66f1abaf68a88ad7d26e9f59d2a3eb75e6f7c4cd25b4972ce63b",
+      "size": 1838256,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/fabric-api-0.170.0%2B26.3.jar"
+    },
+    {
+      "fileName": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "size": 8344584,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+    },
+    {
+      "fileName": "ferritecore-9.0.0-fabric.jar",
+      "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+      "size": 72677,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/ferritecore-9.0.0-fabric.jar"
+    },
+    {
+      "fileName": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
+      "sha256": "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd",
+      "size": 609574,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar"
+    },
+    {
+      "fileName": "ImmediatelyFast-Fabric-1.17.2+26.3.jar",
+      "sha256": "8a352b89a4c855203dc6e541242e545519b3963947c78b9dc312bbd2fecc898b",
+      "size": 107560,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar"
+    },
+    {
+      "fileName": "Ixeris-4.7.1+26.3-fabric.jar",
+      "sha256": "6c2cfb4744565f5de32b0faa90147c38d404bff18923666a7510257500a6ba55",
+      "size": 768962,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/Ixeris-4.7.1%2B26.3-fabric.jar"
+    },
+    {
+      "fileName": "language-reload-1.7.8+26.3.jar",
+      "sha256": "b40ae2cc0e06f222ef30ef3d3d9fb54d31c6ab137d650c3734609c4317b98986",
+      "size": 79325,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/language-reload-1.7.8%2B26.3.jar"
+    },
+    {
+      "fileName": "lithium-fabric-0.26.6+mc26.3.jar",
+      "sha256": "1105ac94bed633f32e5d79de00139dd2425dca322ba6da74550aceaa889695af",
+      "size": 924614,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/lithium-fabric-0.26.6%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "midnightlib-fabric-1.10.1+26.3.jar",
+      "sha256": "487ddba412d4324a40cfe91b212056980efca4280452d398528efe0e6d03bdf5",
+      "size": 66720,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/midnightlib-fabric-1.10.1%2B26.3.jar"
+    },
+    {
+      "fileName": "modernfix-fabric-5.29.1-build.2+mc26.3.jar",
+      "sha256": "f2a869e96bf1a84e2ccfc20ddb1f60a37bda569ff17970eafc0a86608b16116b",
+      "size": 1167611,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "modmenu-21.0.3.jar",
+      "sha256": "159ed0af8af08a012d01c2308ce4de4db084afdb19a585c2f0c704d29bce2b60",
+      "size": 864145,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/modmenu-21.0.3.jar"
+    },
+    {
+      "fileName": "morechathistory-2.0.0.jar",
+      "sha256": "5a98a8c5b5ab9f6e34393ea62ba462e17c696d4319fdeeaf98f516e11afc3587",
+      "size": 3773,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/morechathistory-2.0.0.jar"
+    },
+    {
+      "fileName": "moreculling-fabric-26.3-1.9.2.jar",
+      "sha256": "6e5cd977c5c588e26535bc03d898c5d2ebd3c204c8b45e2677ffd40b98d8eb3b",
+      "size": 297119,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/moreculling-fabric-26.3-1.9.2.jar"
+    },
+    {
+      "fileName": "mru-1.0.45+26.3-fabric.jar",
+      "sha256": "0e8fac04f58c2ddea51e450208074a350e5f46064324788c24b49cc443d2b5d2",
+      "size": 169134,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mru-1.0.45%2B26.3-fabric.jar"
+    },
+    {
+      "fileName": "mwf-client-1.0.0.jar",
+      "sha256": "aa50e9d4543fb04d3b961b7840d429e760a2a82d8d96eb079d6a322bc6c1a67e",
+      "size": 344843,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-client-1.0.0.jar"
+    },
+    {
+      "fileName": "mwf-cooking-1.0.0.jar",
+      "sha256": "801d0ef429a9ed1debc96ac10dd4a28418e6fb33f75955fe97681ca2ae447c24",
+      "size": 293805,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-cooking-1.0.0.jar"
+    },
+    {
+      "fileName": "mwf-core-1.0.0.jar",
+      "sha256": "26e7e826d5b5a27620cc2d95a0dec41f7f5f245e382e85a4cb762d055acc1990",
+      "size": 104723,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-core-1.0.0.jar"
+    },
+    {
+      "fileName": "mwf-economy-1.0.0.jar",
+      "sha256": "9731e8b031d4057c8f5c35dfdf1fc6c30c3573295b41466830fc0720d926a48e",
+      "size": 93905,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-economy-1.0.0.jar"
+    },
+    {
+      "fileName": "optigui-2.3.0-beta.11+26.3.jar",
+      "sha256": "73ce740809ae334f13b47bcc10e93bbc01c78703aea8eab0a61dedef0053374b",
+      "size": 609584,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/optigui-2.3.0-beta.11%2B26.3.jar"
+    },
+    {
+      "fileName": "placeholder-api-3.2.0+26.3.jar",
+      "sha256": "d9a5351b42a8d79cfc2e7f2a471472f9e4dff3b13874c8d420dbb93600b91a85",
+      "size": 254959,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/placeholder-api-3.2.0%2B26.3.jar"
+    },
+    {
+      "fileName": "plasmovoice-fabric-26.3-2.2.2.jar",
+      "sha256": "a4a399ee5a1c980f7c92f612d6f0f2b14abd48fbef7820d526961a6da868ab24",
+      "size": 14397547,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/plasmovoice-fabric-26.3-2.2.2.jar"
+    },
+    {
+      "fileName": "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
+      "sha256": "22cdff52da8655583c4e1b01cc645c7a5945b54c45f2d60c91b490ce509c9c0d",
+      "size": 1496932,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/PlayerAnimationLibMerged-1.3.1%2Bmc.26.x.jar"
+    },
+    {
+      "fileName": "polytone-26.3-6.9.2-fabric.jar",
+      "sha256": "5b17ad6002bfb478e338d4f78b141e4b12c6176b26abceefbff8914e730f1827",
+      "size": 1657196,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/polytone-26.3-6.9.2-fabric.jar"
+    },
+    {
+      "fileName": "puzzle-fabric-2.3.1+26.3.jar",
+      "sha256": "669c4db0b448d6a9f4075d690311f9b5e8ec4ef41410a35c2c524af61a6f34e6",
+      "size": 97291,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/puzzle-fabric-2.3.1%2B26.3.jar"
+    },
+    {
+      "fileName": "reeses-sodium-options-fabric-2.2.9+mc26.3.jar",
+      "sha256": "cd4fee8282aedcd0b290913515df91e66abfe44b522719bc04bded1a4e5d7158",
+      "size": 269171,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/reeses-sodium-options-fabric-2.2.9%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "rrls-5.3.0+mc.26.3.jar",
+      "sha256": "513ffdadf7b92a372fe5535729f012f705fb432b26e63775d08bba1739ce4c6e",
+      "size": 125449,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/rrls-5.3.0%2Bmc.26.3.jar"
+    },
+    {
+      "fileName": "rustling_leaves-fabric-26.3-2.9.4.jar",
+      "sha256": "3b1578db35f19e4899a17a603269d50c112c419655e0581f3f0917ddcffc7706",
+      "size": 692054,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/rustling_leaves-fabric-26.3-2.9.4.jar"
+    },
+    {
+      "fileName": "skyboxify-3.6.1+26.3-fabric.jar",
+      "sha256": "c536f5ab9149bb87343dfb29fd04f6ff45d89c92b2b37c9778b0ccbec7efbdbf",
+      "size": 303285,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/skyboxify-3.6.1%2B26.3-fabric.jar"
+    },
+    {
+      "fileName": "sodium-extra-fabric-0.9.7+mc26.3.jar",
+      "sha256": "c36a08cc9a5b1cab3c0063236e422491c4948ecfd70694eebc504a456dc49488",
+      "size": 483057,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/sodium-extra-fabric-0.9.7%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "sodium-fabric-0.9.4+mc26.3.jar",
+      "sha256": "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f",
+      "size": 1918734,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/sodium-fabric-0.9.4%2Bmc26.3.jar"
+    },
+    {
+      "fileName": "weatherglass-0.6.2-26.3-fabric.jar",
+      "sha256": "ad4be66f5d03a0b256a8ebe46094efe47c1bf3d00d3b0166d67dde4c4b3641f3",
+      "size": 640601,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/weatherglass-0.6.2-26.3-fabric.jar"
+    },
+    {
+      "fileName": "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar",
+      "sha256": "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454",
+      "size": 1127152,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar"
+    }
+  ],
+  "resourcePacks": [
+    {
+      "fileName": "ButterBee_resources-1.1.3-26.3.zip",
+      "sha256": "f1775f12106669309e7b3207ce76c5c0d6b0c140b8853d39d9acf1b1e07e7c97",
+      "size": 660810,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/ButterBee_resources-1.1.3-26.3.zip"
+    },
+    {
+      "fileName": "KSEPSP-9-5-1.zip",
+      "sha256": "73be400567f55536ec1a66a471ce540150242c7d9dac4df5c96b30e77df53ce4",
+      "size": 8015732,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/KSEPSP-9-5-1.zip"
+    },
+    {
+      "fileName": "MWF-ResourcePack.zip",
+      "sha256": "63d5b350a6b9619c2b75a394a23f7070927d736988b607d761bd70ee6e7d5239",
+      "size": 3302100,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
+    }
+  ]
+}
