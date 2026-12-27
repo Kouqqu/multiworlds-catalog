@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.3.13",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.13/MultiWorldsLauncher.exe",
-  "sha256": "c3371db5246fa280e4d85889ab5e58c3b97f2789528963c7a646a4327ebac98a",
-  "size": 148877431,
-  "notes": "Обновление v1.3.13: подсветка кнопок при наведении и звук клика в /clan, /wordle и /mwf help, описание пирамиды радио/дисков."
+  "version": "1.3.22",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.3.22/MultiWorldsLauncher.exe",
+  "sha256": "1c0853544cac8213bfbc1eb042407f1fae870d8ddd5b0f0cb81a201300112e1f",
+  "size": 148889719,
+  "notes": "Обновление v1.3.22: новая тёмно-графитовая тема с акцентами MW FRESH, горный фон, вкладка «Шейдеры» и встроенный Iris Shaders, автоматическая установка в %LocalAppData%\\MultiWorldsLauncher, а также фикс недостающих библиотек для JEI, Particular Reforged, Inventory Particles, ClickThrough+ и Health Bars (плюс все изменения v1.3.14–v1.3.21)."
 }
