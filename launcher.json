@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.3",
-    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.3/MultiWorldsLauncher.exe",
-    "sha256":  "ec6deda294d88d4eb8bc397aa557815eb53c88d1cb3cc96ab14a96c8e000bd04",
-    "size":  148820597,
-    "notes":  "MultiWorlds Launcher v1.4.3: кнопка «ИГРАТЬ» / «УСТАНОВИТЬ» разблокирована для всех игроков (пароль оставлен только для Beta-канала)."
+    "version":  "1.4.4",
+    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.4/MultiWorldsLauncher.exe",
+    "sha256":  "894c4a6fdc45ba1ef39b7a2efb7288087d18ca225aee9eb0215db44a836a2514",
+    "size":  148821621,
+    "notes":  "MultiWorlds Launcher v1.4.4: автоскачивание портативной Java 25, если её нет на ПК (исправлена ошибка \u0027process javaw\u0027), плюс ретраи и снятие ReadOnly против \u0027Access to the path is denied\u0027 при обновлении модов."
 }
