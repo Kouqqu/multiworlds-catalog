@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:21:04Z",
+  "updatedAt": "2026-12-27T02:30:28Z",
   "mods": [
     {
       "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
@@ -300,8 +300,8 @@
     },
     {
       "fileName": "MWF-ResourcePack.zip",
-      "sha256": "63d5b350a6b9619c2b75a394a23f7070927d736988b607d761bd70ee6e7d5239",
-      "size": 3302100,
+      "sha256": "cf68422f6776cc8e3c7594daf56cb64a77a221f9eeb0b20777de019937b55d5c",
+      "size": 3199774,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
     }
   ]
