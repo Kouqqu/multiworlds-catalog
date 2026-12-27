@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:50:21Z",
+  "updatedAt": "2026-12-27T23:00:17Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -21,70 +21,10 @@
       "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-commonraven-1.0.2-fabric-26.3-0.161.0.jar"
     },
     {
-      "fileName": "animalgarden-fennecfox-1.0.2-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 198698,
-      "sha256": "27968d693ead66b48ac718afce758297d90458ab6da41377ad5e3aef3dc705de",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-fennecfox-1.0.2-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-harpseal-1.0.1-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 625338,
-      "sha256": "6a79eef37a279434e0f35d4ca7d99abc1a82d281509ac4d103ee7b0ccaffe0c4",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-harpseal-1.0.1-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-narwhal-1.0.1-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 365705,
-      "sha256": "635da24ac2f3441d45a2a523d7ab244a7deaf03ede86e2e2c7bda41aee15e915",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-narwhal-1.0.1-fabric-26.3-0.161.0.jar"
-    },
-    {
       "fileName": "animalgarden-owl-1.2.8-fabric-26.3-0.161.0.jar",
       "sizeBytes": 161017,
       "sha256": "9e0680bb7689ffc3feb14ed8df5e6663a50ef51d97f8585ea8fea6caa095db66",
       "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-owl-1.2.8-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-porcupine-1.0.5-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 34971,
-      "sha256": "042969a9880b91504e803841db75205da9c1aec2996381c37d4f15f3f0545f0b",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-porcupine-1.0.5-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-prairiedog-1.0.3-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 146123,
-      "sha256": "491fc915451ba9a73a813ba2f9762e9d3f267cf48c04d6d55f97d4ca2af73edf",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-prairiedog-1.0.3-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-redpanda-1.1.3-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 105833,
-      "sha256": "2fa2f5e9b92fedadb2012a77aa1e8aa14a9910079244bd4f1f4e2f497ebb20ee",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-redpanda-1.1.3-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-seaotter-1.1.1-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 277794,
-      "sha256": "006094b29e5ec4e0850acdeec6af97a2f056855535cce4ed3f34de9752287db1",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-seaotter-1.1.1-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-snowleopard-1.0.1-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 363940,
-      "sha256": "32c68e6aad1461256f03e8b05cf88027cf8ff11373a5148093cd1e4c15cfa33c",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-snowleopard-1.0.1-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden-sugarglider-1.0.2-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 231476,
-      "sha256": "d440fea81414e62006a8edc17ca5551af06590d41016d3cd766d47151aa68502",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-sugarglider-1.0.2-fabric-26.3-0.161.0.jar"
-    },
-    {
-      "fileName": "animalgarden_spottedhyena-1.1.1-fabric-26.3-0.161.0.jar",
-      "sizeBytes": 408105,
-      "sha256": "6bf1aa628ecc9ed6363b9e60aa57a391819088e2377ac71d9369881e1091ae97",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden_spottedhyena-1.1.1-fabric-26.3-0.161.0.jar"
     },
     {
       "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
@@ -325,12 +265,6 @@
       "sizeBytes": 93905,
       "sha256": "9731e8b031d4057c8f5c35dfdf1fc6c30c3573295b41466830fc0720d926a48e",
       "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-economy-1.0.0.jar"
-    },
-    {
-      "fileName": "naturalist-2.1.1-fabric-26.3.jar",
-      "sizeBytes": 17153319,
-      "sha256": "4c0a6d1633dd5ab3c76393049091aca727796f70ceffdb491b552d0612ff145c",
-      "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/naturalist-2.1.1-fabric-26.3.jar"
     },
     {
       "fileName": "optigui-2.3.0-beta.11+26.3.jar",
