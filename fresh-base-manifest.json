@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T02:30:28Z",
+  "updatedAt": "2026-12-27T13:15:42Z",
   "mods": [
     {
       "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
@@ -178,8 +178,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "c8bc02050bf28a7642a47963c961d208694a2f743122575c0eae43acf49cf847",
-      "size": 345150,
+      "sha256": "b0e4d245e3453545f739dbdb80e19a7c1cff27c858f5beefbca5e3a9fb0ba19f",
+      "size": 350429,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-client-1.0.0.jar"
     },
     {
@@ -190,8 +190,8 @@
     },
     {
       "fileName": "mwf-core-1.0.0.jar",
-      "sha256": "26e7e826d5b5a27620cc2d95a0dec41f7f5f245e382e85a4cb762d055acc1990",
-      "size": 104723,
+      "sha256": "6db25546d27fc2b04d89b5bcd1fe43372dcfeea5e33ec5e94a4fb960f62f5347",
+      "size": 109308,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-core-1.0.0.jar"
     },
     {
