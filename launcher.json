@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.0",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.0/MultiWorldsLauncher.exe",
-  "sha256": "931a64dd3eb8610dd6a8f592e8209b7b638e89d4bc6c1eef63d9827770d6da13",
-  "size": 148889717,
-  "notes": "Обновление v1.4.0: новая тёмно-графитовая тема с акцентами MW FRESH, горный фон, вкладка «Шейдеры» и встроенный Iris Shaders, автоматическая установка в %LocalAppData%\\MultiWorldsLauncher, а также фикс недостающих библиотек для JEI, Particular Reforged, Inventory Particles, ClickThrough+ и Health Bars (плюс все изменения v1.3.14–v1.3.21)."
+  "version": "1.4.1",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.1/MultiWorldsLauncher.exe",
+  "sha256": "147884a2895c14f3799a88fc62dccd9fdfbd014ae74ed73958842384cdba1fed",
+  "size": 148906613,
+  "notes": "Обновление v1.4.1: добавлено автоматическое дельта-обновление базовых клиентских модов и ресурспаков по кнопке «Играть» (качаются только изменившиеся файлы без перевыпуска всего лаунчера)."
 }
