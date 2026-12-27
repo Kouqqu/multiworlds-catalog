@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.1",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.1/MultiWorldsLauncher.exe",
-  "sha256": "147884a2895c14f3799a88fc62dccd9fdfbd014ae74ed73958842384cdba1fed",
-  "size": 148906613,
-  "notes": "Обновление v1.4.1: добавлено автоматическое дельта-обновление базовых клиентских модов и ресурспаков по кнопке «Играть» (качаются только изменившиеся файлы без перевыпуска всего лаунчера)."
+  "version": "1.4.0",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.0/MultiWorldsLauncher.exe",
+  "sha256": "2399da9ae649abbefea1c82519da367615e6da7b77ca49ee54dc8d4c80940ba9",
+  "size": 148913269,
+  "notes": "MultiWorlds Launcher v1.4.0: фикс автоматической загрузки ресурсов Minecraft (языки, звуки, фон главного меню), дельта-обновление базовых модов через fresh-base-manifest.json, новая графитовая тема MW FRESH, встроенный Iris Shaders, вкладка «Шейдеры», самоустановка и фикс 5 модов каталога."
 }
