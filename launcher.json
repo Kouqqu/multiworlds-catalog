@@ -1,8 +1,8 @@
 {
     "schemaVersion":  1,
-    "version":  "1.4.2",
-    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.2/MultiWorldsLauncher.exe",
-    "sha256":  "83e0e477ae41a4deabb77724a831c2566ae559266e5103466dd3d373d9b883a9",
-    "size":  148821621,
-    "notes":  "MultiWorlds Launcher v1.4.2: новости переведены на GitHub (без блокировки AntiDDOS), включён хотфикс v1.4.1 (исправлено зависание кнопки «ЗАПУЩЕНО» после закрытия Minecraft) и обновлён whitelist базовых модов."
+    "version":  "1.4.3",
+    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.3/MultiWorldsLauncher.exe",
+    "sha256":  "ec6deda294d88d4eb8bc397aa557815eb53c88d1cb3cc96ab14a96c8e000bd04",
+    "size":  148820597,
+    "notes":  "MultiWorlds Launcher v1.4.3: кнопка «ИГРАТЬ» / «УСТАНОВИТЬ» разблокирована для всех игроков (пароль оставлен только для Beta-канала)."
 }
