@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:04:54Z",
+  "updatedAt": "2026-12-27T23:14:14Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -55,12 +55,6 @@
       "sha256": "07a7d2809d46f8eaecf8ebe4b631470c0d926a0e691a6f2ecdefa078f2e611b4",
       "size": 213484,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/bbe-fabric-1.5.1%2Bmc26.3.jar"
-    },
-    {
-      "fileName": "betterfishtanks-1.4.2-26.3-fabric.jar",
-      "sha256": "dbc904dfda995e13168e1cc06f9f2abb798490a6f061a182d067291f97e330ca",
-      "size": 1368712,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/betterfishtanks-1.4.2-26.3-fabric.jar"
     },
     {
       "fileName": "cloth-config-fabric-26.3.172.jar",
@@ -205,12 +199,6 @@
       "sha256": "487ddba412d4324a40cfe91b212056980efca4280452d398528efe0e6d03bdf5",
       "size": 66720,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/midnightlib-fabric-1.10.1%2B26.3.jar"
-    },
-    {
-      "fileName": "mint_lib-0.5.2-26.3-fabric.jar",
-      "sha256": "a84c0ed282c12051b2621ec0bb737e83e181945c462fcdd920027806bf9e30fc",
-      "size": 1210188,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mint_lib-0.5.2-26.3-fabric.jar"
     },
     {
       "fileName": "modernfix-fabric-5.29.1-build.2+mc26.3.jar",
