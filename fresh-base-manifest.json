@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:32:34Z",
+  "updatedAt": "2026-12-27T21:47:41Z",
   "mods": [
     {
       "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
@@ -52,8 +52,8 @@
     },
     {
       "fileName": "diorama-0.16.0-mwf+26.3.jar",
-      "sha256": "d970ce2c8a6ddd63fd7d8fef919ab6628d737f9ff68ce7e8f864867281953179",
-      "size": 2172825,
+      "sha256": "8df98e477a01bfa03b24eb3d088732edc23d85da68e88987d3905efd506bbb44",
+      "size": 2172918,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/diorama-0.16.0-mwf%2B26.3.jar"
     },
     {
@@ -178,8 +178,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "9cfd92a14f8ac34175d7e41699b87b3dd8452f9d07bd58b758555df82236c0b5",
-      "size": 354857,
+      "sha256": "6ecea64e01bfdd5bbb6782637ab9f082fd822b254f0d5aab7bca8a1f309dc70d",
+      "size": 354893,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-client-1.0.0.jar"
     },
     {
