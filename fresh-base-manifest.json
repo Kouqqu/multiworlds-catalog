@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T21:47:41Z",
+  "updatedAt": "2026-12-27T22:20:40Z",
   "mods": [
+    {
+      "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
+      "sha256": "390d8334a893dc61d1c1cba5a9135a6549b037158b18b93570adf265c672b0c8",
+      "size": 116409,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar"
+    },
+    {
+      "fileName": "animalgarden-bullshark-1.1.1-fabric-26.3-0.161.0.jar",
+      "sha256": "bc6d524dade7c2dadb97770b2d092f16e45f9048d20e84c1dd3a3413d9122b33",
+      "size": 57687,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/animalgarden-bullshark-1.1.1-fabric-26.3-0.161.0.jar"
+    },
     {
       "fileName": "animatica-0.7.1+beta.1+26.3-fabric.jar",
       "sha256": "cf58ace1e24997ce9af40152f7caed342e38dc7a0277312f9d04b770bc047f1c",
@@ -13,6 +25,12 @@
       "sha256": "cb05087c39f0d860611aa1fae7cf63560214d1b71378a7c903c18dc370b5c3ce",
       "size": 180194,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/appleskin-fabric-mc26.3-3.0.10.jar"
+    },
+    {
+      "fileName": "aquariuslibs-1.2.0-fabric-26.3-0.160.5.jar",
+      "sha256": "1b94f392ef2fc637f8f076b6d987c4b7e1009fcc310aa34de6e8471b15984cb8",
+      "size": 205224,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/aquariuslibs-1.2.0-fabric-26.3-0.160.5.jar"
     },
     {
       "fileName": "architectury-fabric-22.1.9.jar",
