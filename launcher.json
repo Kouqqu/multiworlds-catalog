@@ -1,8 +1,8 @@
 {
-    "schemaVersion":  1,
-    "version":  "1.4.4",
-    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.4/MultiWorldsLauncher.exe",
-    "sha256":  "894c4a6fdc45ba1ef39b7a2efb7288087d18ca225aee9eb0215db44a836a2514",
-    "size":  148821621,
-    "notes":  "MultiWorlds Launcher v1.4.4: автоскачивание портативной Java 25, если её нет на ПК (исправлена ошибка \u0027process javaw\u0027), плюс ретраи и снятие ReadOnly против \u0027Access to the path is denied\u0027 при обновлении модов."
+  "schemaVersion": 1,
+  "version": "1.4.5",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.5/MultiWorldsLauncher.exe",
+  "sha256": "72b822c03c60d8b81287236b5cfd824341aab921c186f3e3ef91fb42ab5082a0",
+  "size": 158856821,
+  "notes": "MultiWorlds Launcher v1.4.5: Discord Rich Presence (с кнопкой в настройках и передачей статуса в игру), счётчик наигранного времени, поле дополнительных аргументов JVM, опциональные моды World Alive и Cosy Critters, а также вшитые 59 базовых модов (включая Terralith/Clifftree переводы в карте и RPC, хитбоксы/чанки F3+B/F3+G без координат, сохранение зума карты и скрытие меток ближе 15 м, переключатель уведомлений ПАА, строку следующего % копилки, фиксы дистиллятора)."
 }
