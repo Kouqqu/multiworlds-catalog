@@ -167,8 +167,24 @@
       "downloadUrl": "https://cdn.modrinth.com/data/VC2NohMN/versions/4VAHpekk/chesttracker-2.8.4%2B26.3.jar",
       "sizeBytes": 3450883,
       "sha512": "6e54c22b072246a716df5e3adf439e9434a8bf952b1032cd87fe2d9f27f5d889fa037d0e64166549bd3e854f88a4221784f5ac4f5848f327bbe6334a48a51755",
+      "iconUrl": "https://cdn.modrinth.com/data/VC2NohMN/8b1fe0ad5ac8dcc8f568e4fc64b2a56f01810644.webp",
       "iconPathData": "M 14.7,6.3 A 4.5,4.5 0 0 0 9.1,11.9 L 4,17 L 7,20 L 12.1,14.9 A 4.5,4.5 0 0 0 17.7,9.3 L 15,12 L 12,9 Z",
       "accentHex": "#F59E0B",
+      "compatibilityNote": null
+    },
+    {
+      "id": "fresh-chat-patches",
+      "name": "Chat Patches",
+      "version": "8.0.1+26.3-fabric",
+      "category": "Утилиты",
+      "description": "Сохраняет историю чата между перезаходами, добавляет таймстампы, поиск и копирование сообщений.",
+      "fileName": "chatpatches-8.0.1+26.3-fabric.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MOqt4Z5n/versions/d5wgtdWi/chatpatches-8.0.1%2B26.3-fabric.jar",
+      "sizeBytes": 1542682,
+      "sha512": "cd581b4207e4d4e031889c14d6be576c089e5dd0cb3631f04d943d55354c916ee605cb265dfb7a88c1c619b521ca358f47355540184881c3bae6f1f1bb776d14",
+      "iconUrl": "https://cdn.modrinth.com/data/MOqt4Z5n/56c954dea290ef4dd1b0d6ea92a811acac62ca85.png",
+      "iconPathData": "M 4,5 H 20 V 19 H 4 Z M 4,10 H 20 M 9,10 V 19",
+      "accentHex": "#60A5FA",
       "compatibilityNote": null
     }
   ]
