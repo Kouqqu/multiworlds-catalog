@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T13:18:24Z",
+  "updatedAt": "2026-12-29T20:21:52Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -82,9 +82,9 @@
     },
     {
       "fileName": "diorama-0.16.0-mwf+26.3.jar",
-      "sha256": "2aae77c7db4307c8e3d2d0652d2d186f4b3a805c20c364432882b55e4888ce51",
-      "size": 2173167,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/diorama-0.16.0-mwf%2B26.3.jar"
+      "sha256": "6d75ddec1cc6afe75358d43317c2c4169e8a628402e4cd23072a8dadc94fac30",
+      "size": 2187827,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/diorama-0.16.0-mwf%2B26.3.jar"
     },
     {
       "fileName": "dynamic-fps-3.11.11+minecraft-26.3.0-fabric.jar",
@@ -232,27 +232,27 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "292a923f214df91bf15cc3737defc27d015593184f8f427a03f963dda2e60e9b",
-      "size": 369390,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-client-1.0.0.jar"
+      "sha256": "34750c92b31f3de5c6eda04695f68752d75e0847987631f9411df1b53a46d3ea",
+      "size": 392652,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
       "fileName": "mwf-cooking-1.0.0.jar",
-      "sha256": "e482f3efc21b762793242afbc1bf767b8eb739e6ab8ce6e03295820d4a724f97",
-      "size": 294398,
+      "sha256": "41f28a1daea894037b29fc751950eefe24e024337812230e4e9a6485794419cb",
+      "size": 294634,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-cooking-1.0.0.jar"
     },
     {
       "fileName": "mwf-core-1.0.0.jar",
-      "sha256": "6db25546d27fc2b04d89b5bcd1fe43372dcfeea5e33ec5e94a4fb960f62f5347",
-      "size": 109308,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-core-1.0.0.jar"
+      "sha256": "936cdab481fef322c56e8abd55e22e8d9bdc6804f708452acdbcea6863805d4d",
+      "size": 126877,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-core-1.0.0.jar"
     },
     {
       "fileName": "mwf-economy-1.0.0.jar",
-      "sha256": "b7cd44b3faaf0af7c017c4c792a5fe9cb86e80d73764f55b7d237cc2d058dce0",
-      "size": 94160,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-economy-1.0.0.jar"
+      "sha256": "d5971ca501b6708a241f2518082370c891edc6061a9c40fda8deb2425b25d917",
+      "size": 98356,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-economy-1.0.0.jar"
     },
     {
       "fileName": "optigui-2.3.0-beta.11+26.3.jar",
