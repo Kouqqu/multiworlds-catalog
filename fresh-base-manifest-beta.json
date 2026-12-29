@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T23:02:03Z",
+  "updatedAt": "2026-12-29T23:22:29Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -82,8 +82,8 @@
     },
     {
       "fileName": "diorama-0.16.0-mwf+26.3.jar",
-      "sha256": "3a8944566c8f5385b532022a66d2cee2b15c69013f34eefb5fca06ab347ac56e",
-      "size": 2231116,
+      "sha256": "4422a3fb1251ba89393c7f54e32bba1b1710f0b849535e1594d6d5e3725a0b1c",
+      "size": 2238770,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/diorama-0.16.0-mwf%2B26.3.jar"
     },
     {
