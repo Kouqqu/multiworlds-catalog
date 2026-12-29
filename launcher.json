@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.5",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.5/MultiWorldsLauncher.exe",
-  "sha256": "72b822c03c60d8b81287236b5cfd824341aab921c186f3e3ef91fb42ab5082a0",
-  "size": 158856821,
-  "notes": "MultiWorlds Launcher v1.4.5: Discord Rich Presence (с кнопкой в настройках и передачей статуса в игру), счётчик наигранного времени, поле дополнительных аргументов JVM, опциональные моды World Alive и Cosy Critters, а также вшитые 59 базовых модов (включая Terralith/Clifftree переводы в карте и RPC, хитбоксы/чанки F3+B/F3+G без координат, сохранение зума карты и скрытие меток ближе 15 м, переключатель уведомлений ПАА, строку следующего % копилки, фиксы дистиллятора)."
+  "version": "1.4.8",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.8/MultiWorldsLauncher.exe",
+  "sha256": "587b41f95d9dab580bf97384e03cf4de31e5458a25c680231f8f5d2ffc08dca8",
+  "size": 249392654,
+  "notes": "MultiWorlds Launcher v1.4.8: включает всё из v1.4.7 (вкладка «Схематики» 3D и «Папка игры»), фикс конфликта GC-флагов в ExtraJvmArgs, опциональные моды Chest Tracker (Port) и Chat Patches, поддержку удалённого каталога модов для FRESH (mods-catalog.json -> fresh) и поддержку beta-канала базовых модов."
 }
