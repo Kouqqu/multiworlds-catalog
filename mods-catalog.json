@@ -155,5 +155,21 @@
       "accentHex": "#EC4899"
     }
   ],
-  "hiland": []
+  "hiland": [],
+  "fresh": [
+    {
+      "id": "fresh-chest-tracker",
+      "name": "Chest Tracker (Port)",
+      "version": "2.8.4+26.3",
+      "category": "Утилиты",
+      "description": "Запоминает содержимое открытых сундуков и подсвечивает, где лежит нужный предмет.",
+      "fileName": "chesttracker-2.8.4+26.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VC2NohMN/versions/4VAHpekk/chesttracker-2.8.4%2B26.3.jar",
+      "sizeBytes": 3450883,
+      "sha512": "6e54c22b072246a716df5e3adf439e9434a8bf952b1032cd87fe2d9f27f5d889fa037d0e64166549bd3e854f88a4221784f5ac4f5848f327bbe6334a48a51755",
+      "iconPathData": "M 14.7,6.3 A 4.5,4.5 0 0 0 9.1,11.9 L 4,17 L 7,20 L 12.1,14.9 A 4.5,4.5 0 0 0 17.7,9.3 L 15,12 L 12,9 Z",
+      "accentHex": "#F59E0B",
+      "compatibilityNote": null
+    }
+  ]
 }
