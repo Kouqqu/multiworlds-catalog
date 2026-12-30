@@ -82,8 +82,8 @@
     },
     {
       "fileName": "diorama-0.16.0-mwf+26.3.jar",
-      "sha256": "4422a3fb1251ba89393c7f54e32bba1b1710f0b849535e1594d6d5e3725a0b1c",
-      "size": 2238770,
+      "sha256": "1f119339f8b666708d08897693ae655384ff5edde7194b7873137ac26c9ceeb8",
+      "size": 2242079,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/diorama-0.16.0-mwf%2B26.3.jar"
     },
     {
@@ -383,5 +383,5 @@
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
     }
   ],
-  "updated": "2026-12-30T23:25:44+00:00"
+  "updated": "2026-12-30T23:43:56+00:00"
 }
