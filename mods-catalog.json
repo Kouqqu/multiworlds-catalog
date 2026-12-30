@@ -205,8 +205,8 @@
       "RequiresModId": null,
       "RequiresModIds": null,
       "ConflictsWithIds": null,
-      "CompatibilityNote": "Клиентский режим (без содержимого печек/сундуков). При первом запуске автоматически встаёт в правый верхний угол (тема Create Slim), а уведомления MWF сдвигаются ниже.",
-      "IconUrl": null,
+      "CompatibilityNote": null,
+      "IconUrl": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
       "IconPathData": "M 12,3 L 20,7.5 V 16.5 L 12,21 L 4,16.5 V 7.5 Z M 12,12 L 20,7.5 M 12,12 V 21 M 12,12 L 4,7.5",
       "AccentHex": "#A3ED35",
       "FormattedSize": "1,0 МБ"
