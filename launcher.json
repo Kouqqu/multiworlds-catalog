@@ -1,8 +1,8 @@
 {
-    "schemaVersion":  1,
-    "version":  "2.0.0",
-    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v2.0.0/MultiWorldsLauncher.exe",
-    "sha256":  "f908498e6b307337f627fa0ab32404a0c62e122686ab83d760ce405ad994a0f9",
-    "size":  9980928,
-    "notes":  "MultiWorlds Launcher v2.0.0 (Rust / Tauri v2): полностью переписанный лёгкий лаунчер (~9.5 МБ), 3D-схематики с реальными текстурами блоков 26.3, 3D-скины, скриншоты с лайтбоксом, каталог модов, бегущая строка игроков онлайн, Discord Rich Presence, дельта-синк базовых модов и бесшовное автообновление."
+  "schemaVersion": 1,
+  "version": "2.0.1",
+  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v2.0.1/MultiWorldsLauncher.exe",
+  "sha256": "5ca6bcbc5e66d1c4a3e08ed133ab5b189a0fa586549c3d99031a0f10678c59d8",
+  "size": 9960448,
+  "notes": "Фикс v2.0.1: проверка модов перед запуском теперь подтягивает удалённый mods-catalog.json (Jade и будущие опциональные моды больше не удаляются при запуске). Встроен актуальный каталог с Jade и иконкой."
 }
