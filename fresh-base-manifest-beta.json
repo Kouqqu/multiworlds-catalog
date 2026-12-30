@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:48:22Z",
+  "updatedAt": "2026-12-30T16:33:25Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -232,8 +232,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "3a2e2d1473b54699351460df60b9cffde3809d6de91303c4c86c96ec9a83036b",
-      "size": 392714,
+      "sha256": "b36caab2ab6589fda4a4225bde0bd36b4d20def81ed2da0fcef2f79742bbb19a",
+      "size": 400765,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
@@ -340,9 +340,9 @@
     },
     {
       "fileName": "stereo-acoustics-1.0.0.jar",
-      "sha256": "ac877e2974f29b35a3632b3f4ea77c0f43813082bbb080ef9a5ea8541eb1848d",
-      "size": 33323,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/stereo-acoustics-1.0.0.jar"
+      "sha256": "f46ce0288338333c5a48e838e8f44d1cb9ed1f69a2ca551bf3ff7505f2f4bb2c",
+      "size": 33322,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/stereo-acoustics-1.0.0.jar"
     },
     {
       "fileName": "StreamsReflowing-26.3-fabric-2.17.5.jar",
@@ -378,8 +378,8 @@
     },
     {
       "fileName": "MWF-ResourcePack.zip",
-      "sha256": "cf68422f6776cc8e3c7594daf56cb64a77a221f9eeb0b20777de019937b55d5c",
-      "size": 3199774,
+      "sha256": "54457e6397e5724f400b8c3ba957304744d33c8e1c4901b7fc2eea038f38c4e3",
+      "size": 3202367,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
     }
   ]
