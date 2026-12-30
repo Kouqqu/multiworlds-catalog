@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:35:45Z",
+  "updatedAt": "2026-12-30T00:48:22Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -232,15 +232,15 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "34750c92b31f3de5c6eda04695f68752d75e0847987631f9411df1b53a46d3ea",
-      "size": 392652,
+      "sha256": "3a2e2d1473b54699351460df60b9cffde3809d6de91303c4c86c96ec9a83036b",
+      "size": 392714,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
       "fileName": "mwf-cooking-1.0.0.jar",
-      "sha256": "41f28a1daea894037b29fc751950eefe24e024337812230e4e9a6485794419cb",
-      "size": 294634,
-      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-cooking-1.0.0.jar"
+      "sha256": "3939e7cea1e686fa46d5bede7e4b0640047c8772933b214e97590cf9b87fecee",
+      "size": 296122,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-cooking-1.0.0.jar"
     },
     {
       "fileName": "mwf-core-1.0.0.jar",
@@ -340,8 +340,8 @@
     },
     {
       "fileName": "stereo-acoustics-1.0.0.jar",
-      "sha256": "629ea9fec55af20d879ebd5ab1c6aa6a0efb8293932125a45ec29c015b22c9ba",
-      "size": 30366,
+      "sha256": "ac877e2974f29b35a3632b3f4ea77c0f43813082bbb080ef9a5ea8541eb1848d",
+      "size": 33323,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/stereo-acoustics-1.0.0.jar"
     },
     {
