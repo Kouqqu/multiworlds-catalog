@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "1.4.8",
-  "downloadUrl": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v1.4.8/MultiWorldsLauncher.exe",
-  "sha256": "587b41f95d9dab580bf97384e03cf4de31e5458a25c680231f8f5d2ffc08dca8",
-  "size": 249392654,
-  "notes": "MultiWorlds Launcher v1.4.8: включает всё из v1.4.7 (вкладка «Схематики» 3D и «Папка игры»), фикс конфликта GC-флагов в ExtraJvmArgs, опциональные моды Chest Tracker (Port) и Chat Patches, поддержку удалённого каталога модов для FRESH (mods-catalog.json -> fresh) и поддержку beta-канала базовых модов."
+  "version": "1.4.9",
+  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.9/MultiWorldsLauncher.exe",
+  "sha256": "5ffa1b19b444e4bf385624b16f89bf6f39b751c1d1db7709604ffb35730c0d6a",
+  "size": 158958709,
+  "notes": "MultiWorlds Launcher v1.4.9: векторная стартовая анимация MW с настройкой отключения, тактильные анимации (кнопка ИГРАТЬ с бликом и свечением, плавающий индикатор навигации, параллакс фона, пульсирующая точка онлайна, спин обновления и каскад новостей), виджет списка игроков онлайн, компактная кнопка Сайт, белая версия 26.3 со значком тега."
 }
