@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "source": "https://spemotes.spoverlay.ru/download",
+  "updatedAt": "2026-12-30T19:25:17Z",
+  "packs": [
+    {
+      "id": "spemotes-87",
+      "number": 1,
+      "name": "SPEMOTES ALL (все эмоции)",
+      "description": "Полный архив: все паки и категории сразу.",
+      "category": "all",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1KkdA_DArwmi28vFw0MQ8vEXub5n-Ge54&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-88",
+      "number": 2,
+      "name": "SPEMOTES 3.0",
+      "description": "Основной пакет эмоций.",
+      "category": "base",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1uCT3m57LXx5XYnREywpVSLnHOr_b9ikx&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-89",
+      "number": 3,
+      "name": "Танцы",
+      "description": "Танцевальные анимации.",
+      "category": "dances",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1wLiAB1ku7PQ_NQ15F3b0sn8IlQ8sX_3j&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-90",
+      "number": 4,
+      "name": "Танцы 2",
+      "description": "Дополнительные танцы (часть 2).",
+      "category": "dances",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QhnT44iaVurJ2g3fWN3nREVXaW4qTm1U&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-91",
+      "number": 5,
+      "name": "Танцы 3",
+      "description": "Дополнительные танцы (часть 3).",
+      "category": "dances",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=18Aa0ty0O0Y7WT2lY23Wl7-bX7Ct-MwCn&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-92",
+      "number": 6,
+      "name": "Танцы 4",
+      "description": "Дополнительные танцы (часть 4).",
+      "category": "dances",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=11sOeWzpjSUI6PumYMzslYgPMqLigMKXd&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-131",
+      "number": 7,
+      "name": "Танцы 5",
+      "description": "Дополнительные танцы (часть 5).",
+      "category": "dances",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1lxAtJ2Q_XWTTPJhLUUQ0-TJyo_5veZft&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-93",
+      "number": 8,
+      "name": "Природа",
+      "description": "Природные и атмосферные эмоции.",
+      "category": "nature",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1H9TLrbj7zUZHYlRkMVb0fmBx3AcpMeLV&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-105",
+      "number": 9,
+      "name": "Разное",
+      "description": "Разные повседневные эмоции.",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1HfW0NAAGNxVQwmWe2n8EJHF3Ikc-Qwhe&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-106",
+      "number": 10,
+      "name": "Разное 2",
+      "description": "Разные эмоции (часть 2).",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1wOwaDstYJD79JZH0iUdMTcOr5pPSsxKj&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-107",
+      "number": 11,
+      "name": "Разное 3",
+      "description": "Разные эмоции (часть 3).",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ktfxVO6KPvonFtDrkONHRLy0IOaXEnvF&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-108",
+      "number": 12,
+      "name": "Разное 4",
+      "description": "Разные эмоции (часть 4).",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1pQ6vyJQ6Z7yW0raVYvEHoIcvyHVBoUJe&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-126",
+      "number": 13,
+      "name": "Разное 5",
+      "description": "Разные эмоции (часть 5).",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=16TIyn4D1pnS7YfcostwRS5ASTFhcOGMA&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-109",
+      "number": 14,
+      "name": "Ходячие головы",
+      "description": "Эмоции серии «Ходячие головы».",
+      "category": "misc",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=180fJCRuU-YtbMqP6N-a4QH-LOtAI72Ag&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-110",
+      "number": 15,
+      "name": "Мультивселенная",
+      "description": "Отсылки и персонажи (часть 1).",
+      "category": "multiverse",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Hv0CpDrjqO9EHsyk1PXY4iuAgMkxuoLY&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-111",
+      "number": 16,
+      "name": "Мультивселенная 2",
+      "description": "Отсылки и персонажи (часть 2).",
+      "category": "multiverse",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1AgxMAWxE8t7uHBy3VgECNaigUZUaKsid&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-112",
+      "number": 17,
+      "name": "Мультивселенная 3",
+      "description": "Отсылки и персонажи (часть 3).",
+      "category": "multiverse",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1dlVCDpf5CSzZYKWhakYJPm9eE518yerk&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-113",
+      "number": 18,
+      "name": "Спорт",
+      "description": "Спортивные анимации.",
+      "category": "sport",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QlYGa87h3ZVyU4cPXQBDhvz073ahn75Y&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-114",
+      "number": 19,
+      "name": "КСЭПСП",
+      "description": "Пак для КСЭПСП (часть 1).",
+      "category": "ksepsp",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1SSCzwnVclserzj9kMS-BWGbft7R4fUJt&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-130",
+      "number": 20,
+      "name": "КСЭПСП 2",
+      "description": "Пак для КСЭПСП (часть 2).",
+      "category": "ksepsp",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ND0pvmx19I2htApIuhqwR2MA-nq9NTJ9&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-115",
+      "number": 21,
+      "name": "Передвижение",
+      "description": "Походки и позы передвижения (часть 1).",
+      "category": "movement",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1rvBpmrqqv8fyUuT7whzafEYMyRClaXoU&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-116",
+      "number": 22,
+      "name": "Передвижение 2",
+      "description": "Походки и позы передвижения (часть 2).",
+      "category": "movement",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1nuUYJO8jl6byPcJFrgWdJEH3SQCNGJnw&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-117",
+      "number": 23,
+      "name": "Кошмары",
+      "description": "Хоррор- и мистические эмоции (часть 1).",
+      "category": "nightmares",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=14q0vBXvSKYVzJjazrSuGS5aq1yC2AzR0&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-122",
+      "number": 24,
+      "name": "Кошмары 2",
+      "description": "Хоррор- и мистические эмоции (часть 2).",
+      "category": "nightmares",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1b-7-veV8WA5uRJO7wMQHOASj4ofsZgY8&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-128",
+      "number": 25,
+      "name": "Кошмары 3",
+      "description": "Хоррор- и мистические эмоции (часть 3).",
+      "category": "nightmares",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1TAvWFBSjw3t9b40oV2kb70b56p6yFVFH&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-125",
+      "number": 26,
+      "name": "New Year 2025",
+      "description": "Новогодний пак 2025.",
+      "category": "holiday",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1LOKA1euUyRK9_OwUehSZEoyDnENiMg0U&export=download&confirm=t"
+    },
+    {
+      "id": "spemotes-129",
+      "number": 27,
+      "name": "New Year 2026",
+      "description": "Новогодний пак 2026.",
+      "category": "holiday",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Zpeew4_pUgaBrsI8-4DTA4L-IZNtg-RJ&export=download&confirm=t"
+    }
+  ]
+}
