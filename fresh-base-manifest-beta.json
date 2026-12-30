@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:32:38Z",
+  "updatedAt": "2026-12-30T17:39:40Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -232,8 +232,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "cd07803eac1c5d515b4684c557e29e9b1011bfb45b5ccba7d5139cf10af99a6f",
-      "size": 411914,
+      "sha256": "e40a1b5865e369da7f665f280eea269784267976b8ff3a637d71a9b3d6867768",
+      "size": 412021,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
