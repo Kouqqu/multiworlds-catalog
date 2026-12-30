@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T18:41:41Z",
+  "updatedAt": "2026-12-30T18:53:18Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -232,14 +232,14 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "0923e211927336e89493789bcb4ed91c9fdb771bffee500141c4928b496055d2",
-      "size": 412286,
+      "sha256": "3ac19a4daf514a9861353cd6fbbcc482981bdc5a30f0d17c66c0a50b9fc62887",
+      "size": 412695,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
       "fileName": "mwf-cooking-1.0.0.jar",
-      "sha256": "3939e7cea1e686fa46d5bede7e4b0640047c8772933b214e97590cf9b87fecee",
-      "size": 296122,
+      "sha256": "2609214fda816ed83ef4418ae59dcbca2911f7957de8a4cecf01cde29816e920",
+      "size": 296560,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-cooking-1.0.0.jar"
     },
     {
