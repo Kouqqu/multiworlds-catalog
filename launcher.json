@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
-  "version": "1.4.9",
-  "downloadUrl": "https://github.com/phantom4ik-ui/MWU/releases/download/v1.4.9/MultiWorldsLauncher.exe",
-  "sha256": "5ffa1b19b444e4bf385624b16f89bf6f39b751c1d1db7709604ffb35730c0d6a",
-  "size": 158958709,
-  "notes": "MultiWorlds Launcher v1.4.9: векторная стартовая анимация MW с настройкой отключения, тактильные анимации (кнопка ИГРАТЬ с бликом и свечением, плавающий индикатор навигации, параллакс фона, пульсирующая точка онлайна, спин обновления и каскад новостей), виджет списка игроков онлайн, компактная кнопка Сайт, белая версия 26.3 со значком тега."
+    "schemaVersion":  1,
+    "version":  "2.0.0",
+    "downloadUrl":  "https://github.com/Kouqqu/multiworlds-catalog/releases/download/v2.0.0/MultiWorldsLauncher.exe",
+    "sha256":  "f908498e6b307337f627fa0ab32404a0c62e122686ab83d760ce405ad994a0f9",
+    "size":  9980928,
+    "notes":  "MultiWorlds Launcher v2.0.0 (Rust / Tauri v2): полностью переписанный лёгкий лаунчер (~9.5 МБ), 3D-схематики с реальными текстурами блоков 26.3, 3D-скины, скриншоты с лайтбоксом, каталог модов, бегущая строка игроков онлайн, Discord Rich Presence, дельта-синк базовых модов и бесшовное автообновление."
 }
