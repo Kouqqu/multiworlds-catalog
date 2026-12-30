@@ -205,7 +205,7 @@
       "RequiresModId": null,
       "RequiresModIds": null,
       "ConflictsWithIds": null,
-      "CompatibilityNote": "Клиентский режим (без содержимого печек/сундуков). Поставьте оверлей в правый верхний угол (тема Create Slim) — уведомления MWF автоматически сдвигаются ниже.",
+      "CompatibilityNote": "Клиентский режим (без содержимого печек/сундуков). При первом запуске автоматически встаёт в правый верхний угол (тема Create Slim), а уведомления MWF сдвигаются ниже.",
       "IconUrl": null,
       "IconPathData": "M 12,3 L 20,7.5 V 16.5 L 12,21 L 4,16.5 V 7.5 Z M 12,12 L 20,7.5 M 12,12 V 21 M 12,12 L 4,7.5",
       "AccentHex": "#A3ED35",
