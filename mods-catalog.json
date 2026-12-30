@@ -186,6 +186,30 @@
       "iconPathData": "M 4,5 H 20 V 19 H 4 Z M 4,10 H 20 M 9,10 V 19",
       "accentHex": "#60A5FA",
       "compatibilityNote": null
+    },
+    {
+      "Id": "jade",
+      "Name": "Jade",
+      "Version": "26.3.5+fabric",
+      "Category": "Интерфейс",
+      "Description": "Компактная подсказка о блоках, культурах и мобах, на которые вы смотрите. По умолчанию без конфликта с компасом и ПАА.",
+      "FileName": "Jade-mc26.3-Fabric-26.3.5.jar",
+      "DownloadUrl": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
+      "SizeBytes": 1092685,
+      "Sha512": "2e7331e62eb6658268ae92dc42de8b469f50dd6c6a9d2546a6f649bae97c2cdfd8d4c1560948cf46269175d2c79c6c47a36a02685e39d476768d18fbb2a28703",
+      "IsBuiltIn": false,
+      "IsHiddenLibrary": false,
+      "IsShader": false,
+      "IsResourcePack": false,
+      "IsPlaceholder": false,
+      "RequiresModId": null,
+      "RequiresModIds": null,
+      "ConflictsWithIds": null,
+      "CompatibilityNote": "Клиентский режим (без содержимого печек/сундуков). Поставьте оверлей в правый верхний угол (тема Create Slim) — уведомления MWF автоматически сдвигаются ниже.",
+      "IconUrl": null,
+      "IconPathData": "M 12,3 L 20,7.5 V 16.5 L 12,21 L 4,16.5 V 7.5 Z M 12,12 L 20,7.5 M 12,12 V 21 M 12,12 L 4,7.5",
+      "AccentHex": "#A3ED35",
+      "FormattedSize": "1,0 МБ"
     }
   ]
 }
