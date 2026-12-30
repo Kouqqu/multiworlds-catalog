@@ -232,8 +232,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "e775cbbc4bd5178cc218de25995cfa20b2bdc696a1e45183efbac0158e0dbe5b",
-      "size": 423920,
+      "sha256": "00799216559d6b8ac79768e2ee9de258899a2048d886551ad1299920dae9d0ba",
+      "size": 424227,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-client-1.0.0.jar"
     },
     {
@@ -383,5 +383,5 @@
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
     }
   ],
-  "updated": "2026-12-30T23:25:28+00:00"
+  "updated": "2026-12-30T23:25:44+00:00"
 }
