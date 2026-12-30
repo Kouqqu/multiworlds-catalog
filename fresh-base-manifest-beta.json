@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:32:14Z",
+  "updatedAt": "2026-12-30T00:35:45Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -340,8 +340,8 @@
     },
     {
       "fileName": "stereo-acoustics-1.0.0.jar",
-      "sha256": "e0e82f92a7acbf89ae4fc4cc33d03c815e84c552d0f80911b46be4bd555a6198",
-      "size": 30300,
+      "sha256": "629ea9fec55af20d879ebd5ab1c6aa6a0efb8293932125a45ec29c015b22c9ba",
+      "size": 30366,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/stereo-acoustics-1.0.0.jar"
     },
     {
