@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:16:15Z",
+  "updatedAt": "2026-12-30T17:32:38Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -232,8 +232,8 @@
     },
     {
       "fileName": "mwf-client-1.0.0.jar",
-      "sha256": "31823c7ddd959f7364d4651150ebc8bdb36d4624a03e84fdcaa5e67048912d5f",
-      "size": 406688,
+      "sha256": "cd07803eac1c5d515b4684c557e29e9b1011bfb45b5ccba7d5139cf10af99a6f",
+      "size": 411914,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-client-1.0.0.jar"
     },
     {
@@ -250,8 +250,8 @@
     },
     {
       "fileName": "mwf-economy-1.0.0.jar",
-      "sha256": "d5971ca501b6708a241f2518082370c891edc6061a9c40fda8deb2425b25d917",
-      "size": 98356,
+      "sha256": "fdead19ce6b28d274ef48fb112b800100d03bc6047aba624784a3ecb56a4dcfe",
+      "size": 102125,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files-beta/mwf-economy-1.0.0.jar"
     },
     {
