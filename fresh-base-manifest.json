@@ -238,8 +238,8 @@
     },
     {
       "fileName": "mwf-cooking-1.0.0.jar",
-      "sha256": "b8f61d3a7b96218222f524f71fe384db50cb15a45d127f5715d4aeb06cf80373",
-      "size": 317186,
+      "sha256": "f778b43916292ff57e025d9ad621200dd7fe8014c8fda11b2d93594a09771dd0",
+      "size": 318134,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/mwf-cooking-1.0.0.jar"
     },
     {
@@ -383,5 +383,5 @@
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/MWF-ResourcePack.zip"
     }
   ],
-  "updated": "2026-12-31T01:48:55+00:00"
+  "updated": "2026-12-31T01:50:26+00:00"
 }
