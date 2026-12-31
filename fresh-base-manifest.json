@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:57:30Z",
+  "updatedAt": "2026-12-31T14:01:29Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -349,6 +349,12 @@
       "sha256": "fd1c73813377be7988ca4f39e8b434f80dbcd89fdcfeda804a64d9463cbd8ae9",
       "size": 3476330,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/StreamsReflowing-26.3-fabric-2.17.5.jar"
+    },
+    {
+      "fileName": "trmt-0.6-26.3-fabric.jar",
+      "sha256": "4fb3432d286f3b0f91ced879db0a452c8df027ae0549dc1e56ccfb0911f7ffff",
+      "size": 243305,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/trmt-0.6-26.3-fabric.jar"
     },
     {
       "fileName": "weatherglass-0.6.2-26.3-fabric.jar",
