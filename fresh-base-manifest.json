@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:07:22Z",
+  "updatedAt": "2027-01-01T21:14:09Z",
   "mods": [
     {
       "fileName": "animalgarden-alligatorgar-1.0.0-fabric-26.3-0.161.0.jar",
@@ -259,6 +259,12 @@
       "sha256": "73ce740809ae334f13b47bcc10e93bbc01c78703aea8eab0a61dedef0053374b",
       "size": 609584,
       "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/optigui-2.3.0-beta.11%2B26.3.jar"
+    },
+    {
+      "fileName": "PatPat-1.4.0+26.3+fabric.jar",
+      "sha256": "dfaa77a1dd8afef89c3d53d7eba6f61f7b651c3abf96791b8c76398f73a73dca",
+      "size": 1311909,
+      "url": "https://github.com/Kouqqu/multiworlds-catalog/releases/download/fresh-base-files/PatPat-1.4.0%2B26.3%2Bfabric.jar"
     },
     {
       "fileName": "placeholder-api-3.2.0+26.3.jar",
